@@ -1,0 +1,9 @@
+*
+!.gitignore
+!README.md
+!shelf/
+!shelf/*.py
+!tests/
+!tests/*.py
+!docs/
+!docs/*.md
